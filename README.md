@@ -3,6 +3,7 @@
 e-commerce-and-online-order-manegment-system
 
 ##The Online E-Commerce and Order Management System Is a Web Based Platform that enables customer to search products and manage shopping carts ,secure digital payment and track real order in real time
+
 ##Stakeholders
 
 1.Customer
@@ -38,41 +39,49 @@ Us8|As a customer,i want to request return and refund 7 days delivery,so that i 
 ##Acceptance Criteria(Given-When-Then)
 
 ###US1:Search and filter product
+
 Given:A customer is on the homepage.
 When:The customer enters a product name in the serach box.
 Then:The system display matching products.
 
 ###US2:Shopping cart management
+
 Given:A customer is viewing and available product.
 When:The customer clicks the add to cart button.
 Then:The product is added to a shopping cart and the cart count is updated.
 
 ###US3:Secure Online Payment
+
 Given:A customer has added product to a cart.
 When:The customer selected a payment method and complete the payment.
 Then:The system confirm the order and generate and the order id.
 
 ###US4:Order Tracking:
+
 Given:A customer has successfully placed an order.
 When:The customer opens the my order page.
 Then:The system display the current order status and expected delivery date.
 
 ###US5:Manage Product Listings:
+
 Given:A store admin is logged into the admin dashboard.
 When:The admin adds a new product with the valid details.
 Then:The product is saved and displayed in the product catlog.
 
 ###US6:Low Stock Alert:
+
 Given:A product has minimum stock limit of 5  units.
 When:The product stock becomes less than 5 units.
 Then:The system sends a low stock notification to the store admin
 
 ###US7:Product Rating And Reviews:
+
 Given:A customer has purchased and received a product.
 When:The customer submits a rating and review.
 Then:The system saves and display the reviews.
 
 ###US8:Retain and Refund:
+
 Given:A customer has received a product within a last 7 days.
 When:The customer submits a valis request.
 Then:The system register the return request and display its status.
